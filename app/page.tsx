@@ -1,5 +1,5 @@
-import { QuadraticPolypad } from "@/components/QuadraticPolypad";
+import { QuadraticActivity } from "@/components/QuadraticActivity";
 
 export default function Home() {
-  return <QuadraticPolypad />;
+  return <QuadraticActivity />;
 }

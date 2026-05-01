@@ -12,6 +12,14 @@ The app connects three views of the same equation:
 
 ## Quick Start
 
+Use Node.js `20.19.0` or newer. If you use `nvm`, run:
+
+```bash
+nvm use
+```
+
+Then install dependencies and start the local dev server:
+
 ```bash
 npm install
 npm run dev
@@ -19,7 +27,34 @@ npm run dev
 
 Open `http://localhost:3000`.
 
-For local-only workspace builds where dependencies already exist in an enclosing workspace, the scripts set `NEXT_IGNORE_INCORRECT_LOCKFILE=1` so Next.js does not try to patch a parent lockfile.
+The default page is now a guided visual activity based on the 10-screen quadratic
+flow. The original open-ended polypad studio is still available at
+`http://localhost:3000/studio`.
+
+A more expressive gallery-style quadratic visualization is available at
+`http://localhost:3000/art`.
+
+A nature-fractal art page based on the Barnsley fern is available at
+`http://localhost:3000/fractal`.
+
+An Amplify-style submission page with a geometric virtual manipulative is
+available at `http://localhost:3000/amplify`.
+
+A quadratic cloud, beach, and wave polypad generator is available at
+`http://localhost:3000/seascape`.
+
+A classroom handoff page for building the seascape inside Amplify Polypad is
+available at `http://localhost:3000/import-pack`. It exports a 2D background
+PNG, 3D reference PNG, native Polypad recipe JSON, and a teacher checklist for
+rebuilding and importing the saved Polypad URL into Activity Builder.
+
+If port `3000` is busy, choose another port:
+
+```bash
+npm run dev -- -p 3001
+```
+
+For local-only workspace builds, the scripts set `NEXT_IGNORE_INCORRECT_LOCKFILE=1` so Next.js does not try to patch a parent lockfile.
 
 ## Scripts
 
