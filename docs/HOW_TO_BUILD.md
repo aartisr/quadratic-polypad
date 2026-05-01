@@ -12,15 +12,8 @@ cd quadratic-polypad
 npm install lucide-react
 ```
 
-Keep the package private for local builds and private repository usage:
-
-```json
-{
-  "private": true
-}
-```
-
-For this repo, the scripts include `NEXT_IGNORE_INCORRECT_LOCKFILE=1`. That keeps local builds quiet when the app is nested inside a larger workspace and Next.js can see a parent lockfile.
+The scripts use standard Next.js commands so the app can run locally and deploy
+cleanly on Vercel.
 
 The implementation here keeps the app intentionally small:
 

@@ -2,7 +2,7 @@
 
 An interactive Next.js application for visually solving quadratic equations.
 
-This repository is configured as a private local project with `"private": true` in `package.json`. It is meant for local builds, installs, and private source control, not npm publishing.
+The source is ready for GitHub and Vercel deployment.
 
 The app connects three views of the same equation:
 
@@ -54,7 +54,19 @@ If port `3000` is busy, choose another port:
 npm run dev -- -p 3001
 ```
 
-For local-only workspace builds, the scripts set `NEXT_IGNORE_INCORRECT_LOCKFILE=1` so Next.js does not try to patch a parent lockfile.
+## Vercel Deployment
+
+This project is ready for Vercel as a standard Next.js app.
+
+- Framework preset: `Next.js`
+- Install command: `npm ci`
+- Build command: `npm run build`
+- Output directory: Vercel auto-detects the Next.js `.next` output
+- Node.js: pinned to `20.x` through `package.json` `engines`
+
+The included `vercel.json`, `.npmrc`, `package-lock.json`, and `package.json`
+are set up so Vercel installs from the public npm registry and builds without
+workspace-specific local assumptions.
 
 ## Scripts
 

@@ -1,12 +1,21 @@
 {
   "name": "quadratic-polypad",
   "version": "0.1.0",
-  "private": true,
   "description": "An interactive Next.js math polypad for visually solving quadratic equations.",
+  "author": "aartisr",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aartisr/quadratic-polypad.git"
+  },
+  "packageManager": "npm@10.8.2",
+  "engines": {
+    "node": "20.x",
+    "npm": ">=10"
+  },
   "scripts": {
-    "dev": "NEXT_IGNORE_INCORRECT_LOCKFILE=1 next dev --webpack",
-    "build": "NEXT_IGNORE_INCORRECT_LOCKFILE=1 next build",
-    "start": "NEXT_IGNORE_INCORRECT_LOCKFILE=1 next start",
+    "dev": "next dev --webpack",
+    "build": "next build",
+    "start": "next start",
     "lint": "eslint . --ext .js,.mjs,.cjs,.ts,.tsx",
     "typecheck": "tsc --noEmit"
   },
